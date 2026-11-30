@@ -27,6 +27,7 @@ from app.database.db import (
     load_events,
 )
 from app.local_clock import local_now
+from app.normalize.times import start_minutes
 from app.normalize.confidence import confidence_band
 
 logger = logging.getLogger(__name__)
@@ -371,6 +372,13 @@ def _health(events: list[dict], path: Path) -> dict:
     }
 
 
+def _start_sort_key(e: dict) -> int:
+    """Same-day ordering by start time; a show with no known time (TBD)
+    sorts after every timed show that day rather than first."""
+    mins = start_minutes(e.get("time_start"))
+    return mins if mins is not None else 24 * 60
+
+
 def _pick_featured_group(
     events: list[dict], start_date: str, end_date: str, *,
     allow_ties_at_tier_0: bool = False,
@@ -389,14 +397,15 @@ def _pick_featured_group(
     allow_ties_at_tier_0 and the best tier present IS 0 (a combo), every
     tied combo match is returned instead of just one -- multiple genuinely
     favorite-artist-at-favorite-venue shows the same night are all worth
-    surfacing, not just whichever happens to sort first.
+    surfacing, not just whichever happens to sort first -- listed by start
+    time (artists.csv order only breaks a same-time tie).
 
     When include_all_performer_favorites is set (the week card) and at
     least one performer-favorite match exists in range, the single-best-
     tier restriction is dropped for those matches: every performer favorite
     (tier 0 or 1) gets a slot, one per DISTINCT performer -- its single
-    soonest match in range, chronological order (tier only breaks a
-    same-date tie) -- a starred artist playing a non-favorite venue is
+    soonest match in range, chronological order by date then start time
+    (tier only breaks a same-time tie; a TBD time sorts last that day) -- a starred artist playing a non-favorite venue is
     still a reason to go, so it shouldn't lose its spot to an unrelated
     combo match later in the week (confirmed live 2026-07-22: Will Thompson
     at Aaron Bessant Park, a non-favorite venue, was crowded out entirely
@@ -458,7 +467,9 @@ def _pick_featured_group(
     if include_all_performer_favorites:
         performer_matches = [t for t in scored if t[2]]
         if performer_matches:
-            performer_matches.sort(key=lambda t: (t[1].get("date") or "", t[0][0], t[0][2], t[0][3], t[0][4]))
+            performer_matches.sort(key=lambda t: (
+                t[1].get("date") or "", _start_sort_key(t[1]), t[0][0], t[0][2], t[0][3], t[0][4],
+            ))
             seen_slots: set[tuple[str, str]] = set()
             deduped: list[tuple[dict, bool, bool]] = []
             for key, e, pf, vf in performer_matches:
@@ -476,7 +487,9 @@ def _pick_featured_group(
     scored.sort(key=lambda t: t[0])
     best_tier = scored[0][0][0]
     if allow_ties_at_tier_0 and best_tier == 0:
-        return [(e, pf, vf) for key, e, pf, vf in scored if key[0] == 0]
+        ties = [t for t in scored if t[0][0] == 0]
+        ties.sort(key=lambda t: (t[0][1], _start_sort_key(t[1]), t[0][2:]))
+        return [(e, pf, vf) for key, e, pf, vf in ties]
     _, ev, performer_fav, venue_fav = scored[0]
     return [(ev, performer_fav, venue_fav)]
 
@@ -618,13 +631,14 @@ def generate(out_path: Path = DEFAULT_OUT, run_id: str | None = None,
     """Render the dashboard for current knowledge (or a specific run) into out_path."""
     template = TEMPLATE.read_text(encoding="utf-8")
     events = load_events(run_id=run_id, path=path) if run_id else load_current_events(path=path)
-    # date ascending; within a date, favorite performers first, then
-    # insertion order -- so a starred artist never gets buried below a
-    # run of non-favorites sharing the same date.
+    # date ascending; within a date, favorite performers first, then by
+    # start time (TBD last), then insertion order -- so a starred artist
+    # never gets buried below a run of non-favorites sharing the same date.
     performer_meta = _load_performer_meta()
     events.sort(key=lambda e: (
         (e.get("date") or ""),
         not _performer_favorite(e.get("performer") or e.get("name"), performer_meta),
+        _start_sort_key(e),
         e.get("id") or 0,
     ))
 

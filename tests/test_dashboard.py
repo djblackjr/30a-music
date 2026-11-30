@@ -721,3 +721,37 @@ def test_hero_cards_precomputed_for_upcoming_days(monkeypatch):
     assert "Tomorrow Act" in by_date[_d(1)]["tonight"]
     assert "Tonight" in by_date[_d(1)]["tonight"]
     assert "Today Act" not in by_date[_d(1)]["tonight"] + by_date[_d(1)]["week"]
+
+
+def test_hero_week_card_orders_same_day_shows_by_start_time(monkeypatch):
+    # Requested 2026-11-30: same-day entries on the week card read in tier /
+    # artists.csv order (a 7 PM show listed above a 6 PM one). Within a date
+    # they now follow start time, with a TBD time last.
+    monkeypatch.setattr(render, "_load_favorite_venues", lambda *a, **k: {"fav venue"})
+    monkeypatch.setattr(render, "_load_performer_meta", lambda *a, **k: {
+        "late combo act": True, "early act": True, "tbd act": True, "lead act": True,
+    })
+    day = _d(3)
+    html, _ = _render_to_temp([
+        {"performer": "Lead Act", "venue": "Bar Zero", "date": _d(1),
+         "time_start": "8PM", "source": "venue"},
+        {"performer": "TBD Act", "venue": "Bar Three", "date": day,
+         "time_start": None, "source": "venue"},
+        {"performer": "Late Combo Act", "venue": "Fav Venue", "date": day,
+         "time_start": "7PM", "source": "venue"},
+        {"performer": "Early Act", "venue": "Bar Two", "date": day,
+         "time_start": "6PM", "source": "venue"},
+    ])
+    _, week = _hero_chunks(html)
+    assert week.index("Early Act") < week.index("Late Combo Act") < week.index("TBD Act")
+
+
+def test_start_minutes():
+    from app.normalize.times import start_minutes
+    assert start_minutes("6:00 PM") == 18 * 60
+    assert start_minutes("6-9 PM") == 18 * 60
+    assert start_minutes("12:00 PM") == 12 * 60
+    assert start_minutes("12:30 AM") == 30
+    assert start_minutes("11:00 AM - 2:00 PM") == 11 * 60
+    assert start_minutes(None) is None
+    assert start_minutes("TBD") is None

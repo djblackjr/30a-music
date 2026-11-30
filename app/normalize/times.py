@@ -151,6 +151,20 @@ def split_time_range(value: str | None) -> tuple[str | None, str | None]:
     return (_format_token(h1, m1, mer1), _format_token(h2, m2, mer2))
 
 
+def start_minutes(value: str | None) -> int | None:
+    """Minutes past midnight for a time's start ("6:30 PM", "6-9 PM",
+    "6:00 PM - 9:00 PM"), for sorting same-day shows chronologically.
+    None when there's no parseable start time with a meridiem."""
+    start, _end = split_time_range(value)
+    if not start:
+        return None
+    parsed = _parse_time_token(start)
+    if not parsed or parsed[2] is None:
+        return None
+    hour, minute, meridiem = parsed
+    return (hour % 12 + (12 if meridiem == "P" else 0)) * 60 + minute
+
+
 def format_time_range(value: str | None) -> str | None:
     """Single display string: 'H:MM AM/PM' or 'H:MM AM/PM - H:MM AM/PM'."""
     start, end = split_time_range(value)
