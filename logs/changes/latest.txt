@@ -1,13 +1,19 @@
-Changelog: 20261202_105652
-Recorded: 2026-12-02T10:56:54
-+8 new  ~0 changed  -0 removed  64 unchanged
+Changelog: 20261202_182703_inbox
+Recorded: 2026-12-02T18:27:04
++7 new  ~1 changed  -0 removed  0 unchanged
 
-New (8):
-  · Ronnie Presley @ Shunk Gulley  2026-11-04 4:00 PM
-  · Ronnie Presley @ Shunk Gulley  2026-11-05 4:00 PM
-  · Justin Fobes @ Shunk Gulley  2026-11-06 4:00 PM
-  · Chris Johnson @ Shunk Gulley  2026-11-12 4:00 PM
-  · Chris Johnson @ Shunk Gulley  2026-11-13 4:00 PM
-  · Trevor Finlay @ Shunk Gulley  2026-11-18 4:00 PM
-  · Trevor Finlay @ Shunk Gulley  2026-11-19 4:00 PM
-  · Trevor Finlay @ Shunk Gulley  2026-11-20 4:00 PM
+New (7):
+  · Dion Jones @ Papa Surf  2026-12-04 6:00 PM
+  · Dion Jones @ Papa Surf  2026-12-11 6:00 PM
+  · Tanner Lee Gray's Winter WonderJam @ Papa Surf  2026-12-17 6:00 PM
+  · Nate Kelly @ Papa Surf  2026-12-26 6:00 PM
+  · Brett Stafford @ Papa Surf  2026-12-27 6:00 PM
+  · Eric Stockton Band @ Papa Surf  2026-12-30 6:00 PM
+  · Brett Stafford @ Papa Surf  2026-12-31 12:00 PM
+
+Changed (1):
+  · Stevie Monce @ Papa Surf  2026-12-12 6:00 PM
+      time_start: '5:00 PM' -> '6:00 PM'
+      confidence: 0.78 -> 0.663
+      source: 'image:steviemonce_december_calendar_2026-11-30.png' -> 'image:papasurf_december_calendar_2026-12-02.png'
+      source_count: 1 -> 2
