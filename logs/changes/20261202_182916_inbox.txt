@@ -1,0 +1,20 @@
+Changelog: 20261202_182916_inbox
+Recorded: 2026-12-02T18:29:17
++8 new  ~1 changed  -0 removed  0 unchanged
+
+New (8):
+  · Dion Jones @ Papa Surf  2026-12-04 6:00 PM
+  · Dion Jones @ Papa Surf  2026-12-11 6:00 PM
+  · Tanner Lee Gray's Winter WonderJam @ Papa Surf  2026-12-17 6:00 PM
+  · Nate Kelly @ Papa Surf  2026-12-26 6:00 PM
+  · Brett Stafford @ Papa Surf  2026-12-27 12:00 PM
+  · Stevie Monce @ Papa Surf  2026-12-27 6:00 PM
+  · Eric Stockton Band @ Papa Surf  2026-12-30 6:00 PM
+  · Brett Stafford @ Papa Surf  2026-12-31 12:00 PM
+
+Changed (1):
+  · Stevie Monce @ Papa Surf  2026-12-12 6:00 PM
+      time_start: '5:00 PM' -> '6:00 PM'
+      confidence: 0.78 -> 0.663
+      source: 'image:papasurf_december_calendar_2026-12-02.png' -> 'image:papasurf_december_calendar_clean_2026-12-02.png'
+      source_count: 1 -> 2
