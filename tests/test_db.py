@@ -371,3 +371,44 @@ def test_detect_schedule_conflicts_ignores_distant_different_weekday_bookings(tm
     upsert_events(events, run_id="R1", path=db)
 
     assert detect_schedule_conflicts(db) == []
+
+
+def _agg_obs(source, time_start, confidence, observed_at="2026-12-01T00:00:00"):
+    return {"source": source, "time_start": time_start, "confidence": confidence,
+            "observed_at": observed_at, "stage": None}
+
+
+def test_venue_authoritative_source_wins_time_over_artist_calendar():
+    # User rule 2026-12-02: Papa Surf's own calendar sets the start time
+    # regardless of what an artist's calendar says -- even when the artist
+    # source is fresher or scores higher. Not flagged as a conflict.
+    from app.normalize.provenance import aggregate_observations
+    agg = aggregate_observations([
+        _agg_obs("image:papasurf_december_calendar_clean_2026-12-02.png", "6:00 PM", 0.70),
+        _agg_obs("image:steviemonce_december_calendar_2026-11-30.png", "5:00 PM", 0.90,
+                 observed_at="2026-12-05T00:00:00"),
+    ])
+    assert agg["resolved_fields"]["time_start"] == "6:00 PM"
+    assert agg["conflict_flag"] == 0
+    assert agg["source_count"] == 2
+
+
+def test_venue_authoritative_sources_disagreeing_still_conflict():
+    # Two versions of the venue's OWN calendar disagreeing (the November
+    # 5-vs-6 PM case) is still a real conflict for a human to settle.
+    from app.normalize.provenance import aggregate_observations
+    agg = aggregate_observations([
+        _agg_obs("image:papasurf_card_photo.jpg", "6:00 PM", 0.78),
+        _agg_obs("image:papasurf_instagram_post.png", "5:00 PM", 0.78),
+        _agg_obs("image:steviemonce_week.png", "5:00 PM", 0.78),
+    ])
+    assert agg["conflict_flag"] == 1
+
+
+def test_no_venue_authoritative_source_keeps_normal_conflict_behavior():
+    from app.normalize.provenance import aggregate_observations
+    agg = aggregate_observations([
+        _agg_obs("image:redfishtaco_calendar.png", "6:00 PM", 0.78),
+        _agg_obs("image:steviemonce_week.png", "5:00 PM", 0.78),
+    ])
+    assert agg["conflict_flag"] == 1

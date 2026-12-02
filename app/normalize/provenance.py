@@ -270,6 +270,25 @@ def _coalesce_fields(observations: list[dict], primary: dict) -> dict:
     return resolved
 
 
+# Sources that are a venue's OWN schedule and outrank every other source on
+# time for that venue's events -- set by the user 2026-12-02 for Papa Surf:
+# "all starting times for Papa Surf should be 6 p.m. where noted, regardless
+# of what the artist calendar says" (Stevie Monce's own calendar had 5 PM
+# for a show Papa Surf's December card prints at 6:00). Matched on the
+# source prefix, so screenshots of that venue's posts must keep this
+# filename prefix when saved to images/inbox/ (e.g.
+# papasurf_december_calendar_2026-12-02.png). Other sources still count
+# toward source_count/confidence -- they corroborate that the show exists --
+# but a time they disagree on is overridden rather than flagged.
+VENUE_AUTHORITATIVE_SOURCE_PREFIXES: tuple[str, ...] = (
+    "image:papasurf_",
+)
+
+
+def _is_venue_authoritative(o: dict) -> bool:
+    return (o.get("source") or "").lower().startswith(VENUE_AUTHORITATIVE_SOURCE_PREFIXES)
+
+
 def aggregate_observations(observations: list[dict]) -> dict:
     """
     Aggregate ALL observations of one event (in-memory or loaded from the DB)
@@ -292,13 +311,18 @@ def aggregate_observations(observations: list[dict]) -> dict:
     "9:30AM"/"12:30 pm" observation from 2026-08-08 kept beating that day's
     correctly formatted "9:30 AM"/"12:30 PM" re-observation on every run).
     """
-    primary = max(observations, key=lambda o: (o.get("confidence") or 0.0, o.get("observed_at") or ""))
+    authoritative = [o for o in observations if _is_venue_authoritative(o)]
+    candidates = authoritative or observations
+    primary = max(candidates, key=lambda o: (o.get("confidence") or 0.0, o.get("observed_at") or ""))
 
     consensus_time  = primary.get("time_start")
     consensus_stage = (primary.get("stage") or "").strip().lower()
 
+    # With a venue-authoritative source present, only disagreement AMONG
+    # those sources is a real conflict (e.g. a venue posting two versions
+    # of its own calendar); anyone else's differing time is overridden.
     conflicts = []
-    for o in observations:
+    for o in candidates:
         os_ = (o.get("stage") or "").strip().lower()
         if _times_conflict(o.get("time_start"), consensus_time) or \
            (os_ and consensus_stage and os_ != consensus_stage):
@@ -314,7 +338,7 @@ def aggregate_observations(observations: list[dict]) -> dict:
 
     conflict_reason = None
     if has_conflict:
-        times = sorted({(o.get("time_start") or "").strip() for o in observations
+        times = sorted({(o.get("time_start") or "").strip() for o in candidates
                         if start_minutes(o.get("time_start")) is not None},
                        key=lambda t: start_minutes(t))
         conflict_reason = "Time mismatch: " + " vs ".join(times) if len(times) > 1 else "Source conflict"
