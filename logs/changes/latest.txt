@@ -1,5 +1,5 @@
-Changelog: 20261203_150536
-Recorded: 2026-12-03T15:05:41
+Changelog: 20261204_205540
+Recorded: 2026-12-04T20:55:43
 +9 new  ~0 changed  -0 removed  64 unchanged
 
 New (9):
@@ -11,4 +11,4 @@ New (9):
   · Trevor Finlay @ Shunk Gulley  2026-11-18 4:00 PM
   · Trevor Finlay @ Shunk Gulley  2026-11-19 4:00 PM
   · Trevor Finlay @ Shunk Gulley  2026-11-20 4:00 PM
-  · Mike Whitty & Friends @ The Bay  2027-11-28 4:00 PM
+  · Dan Milicevic @ Shunk Gulley  2026-12-02 4:00 PM
