@@ -1,46 +1,15 @@
-Changelog: 20261206_002738_inbox
-Recorded: 2026-12-06T00:27:39
-+41 new  ~0 changed  -0 removed  0 unchanged
+Changelog: 20261206_203730
+Recorded: 2026-12-06T20:37:32
++10 new  ~0 changed  -0 removed  61 unchanged
 
-New (41):
-  · Will Thompson @ Spanish Trail Playhouse  2027-01-08
-  · Will Thompson @ Panama City Center for the Arts  2027-01-15
-  · Will Thompson @ Distillery 98  2027-01-22
-  · Will Thompson @ Mural City  2027-01-29 6:30 PM
-  · Will Thompson @ Old Florida Fish House  2027-01-30
-  · Will Thompson @ Capt. Anderson's  2027-02-04
-  · Will Thompson @ Capt. Anderson's  2027-02-05
-  · Will Thompson @ Panama City Center for the Arts  2027-02-11
-  · Will Thompson @ Downtown Boxing Ring  2027-02-27
-  · Will Thompson @ Horse Power Pavilion  2027-03-05
-  · Will Thompson @ Distillery 98  2027-03-06
-  · Will Thompson @ Spanish Trail Playhouse  2027-03-12
-  · Will Thompson @ Panama City Center for the Arts  2027-03-26
-  · Will Thompson @ Atelier  2027-04-02
-  · Will Thompson @ The Ghetto Palace  2027-04-09
-  · Will Thompson @ Panama City Center for the Arts  2027-04-22
-  · Will Thompson @ Old Florida Fish House  2027-04-30
-  · Will Thompson @ Panama City Center for the Arts  2027-05-13
-  · Will Thompson @ Spanish Trail Playhouse  2027-05-15
-  · Will Thompson @ Horse Power Pavilion  2027-05-28
-  · Will Thompson @ Distillery 98  2027-06-11
-  · Will Thompson @ Panama City Center for the Arts  2027-07-09
-  · Will Thompson @ Capt. Anderson's  2027-07-22
-  · Will Thompson @ Spanish Trail Playhouse  2027-07-23
-  · Will Thompson @ Old Florida Fish House  2027-08-19
-  · Will Thompson @ Panama City Center for the Arts  2027-08-20
-  · Will Thompson @ Capt. Anderson's  2027-08-27
-  · Will Thompson @ Horse Power Pavilion  2027-09-04
-  · Will Thompson @ Old Florida Fish House  2027-09-09
-  · Will Thompson @ Panama City Center for the Arts  2027-09-10
-  · Will Thompson @ Spanish Trail Playhouse  2027-09-17
-  · Will Thompson @ Capt. Anderson's  2027-09-30
-  · Will Thompson @ Horse Power Pavilion  2027-10-01
-  · Will Thompson @ Capt. Anderson's  2027-10-14
-  · Will Thompson @ Old Florida Fish House  2027-10-28
-  · Will Thompson @ Old Florida Fish House  2027-11-12
-  · Will Thompson @ Panama City Center for the Arts  2027-11-18
-  · Will Thompson @ Atelier  2027-11-27
-  · Will Thompson @ Capt. Anderson's  2027-12-02
-  · Will Thompson @ Panama City Center for the Arts  2027-12-09
-  · Will Thompson @ Old Florida Fish House  2027-12-16
+New (10):
+  · Ronnie Presley @ Shunk Gulley  2026-11-05 4:00 PM
+  · Justin Fobes @ Shunk Gulley  2026-11-06 4:00 PM
+  · Chris Johnson @ Shunk Gulley  2026-11-12 4:00 PM
+  · Chris Johnson @ Shunk Gulley  2026-11-13 4:00 PM
+  · Trevor Finlay @ Shunk Gulley  2026-11-18 4:00 PM
+  · Trevor Finlay @ Shunk Gulley  2026-11-19 4:00 PM
+  · Trevor Finlay @ Shunk Gulley  2026-11-20 4:00 PM
+  · Dan Milicevic @ Shunk Gulley  2026-12-02 4:00 PM
+  · Dan Milicevic @ Shunk Gulley  2026-12-03 4:00 PM
+  · Dan Milicevic @ Shunk Gulley  2026-12-04 4:00 PM
