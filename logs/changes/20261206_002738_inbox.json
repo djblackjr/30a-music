@@ -1,0 +1,343 @@
+{
+  "run_id": "20261206_002738_inbox",
+  "recorded_at": "2026-12-06T00:27:39",
+  "summary": {
+    "new": 41,
+    "changed": 0,
+    "removed": 0,
+    "unchanged": 0,
+    "total_delta": 41
+  },
+  "new": [
+    {
+      "performer": "Will Thompson",
+      "venue": "Spanish Trail Playhouse",
+      "date": "2027-01-08",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-01-15",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Distillery 98",
+      "date": "2027-01-22",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Mural City",
+      "date": "2027-01-29",
+      "time_start": "6:30 PM",
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Old Florida Fish House",
+      "date": "2027-01-30",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Capt. Anderson's",
+      "date": "2027-02-04",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Capt. Anderson's",
+      "date": "2027-02-05",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-02-11",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Downtown Boxing Ring",
+      "date": "2027-02-27",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Horse Power Pavilion",
+      "date": "2027-03-05",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Distillery 98",
+      "date": "2027-03-06",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Spanish Trail Playhouse",
+      "date": "2027-03-12",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-03-26",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Atelier",
+      "date": "2027-04-02",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "The Ghetto Palace",
+      "date": "2027-04-09",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-04-22",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Old Florida Fish House",
+      "date": "2027-04-30",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-05-13",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Spanish Trail Playhouse",
+      "date": "2027-05-15",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Horse Power Pavilion",
+      "date": "2027-05-28",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Distillery 98",
+      "date": "2027-06-11",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-07-09",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Capt. Anderson's",
+      "date": "2027-07-22",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Spanish Trail Playhouse",
+      "date": "2027-07-23",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Old Florida Fish House",
+      "date": "2027-08-19",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-08-20",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Capt. Anderson's",
+      "date": "2027-08-27",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Horse Power Pavilion",
+      "date": "2027-09-04",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Old Florida Fish House",
+      "date": "2027-09-09",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-09-10",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Spanish Trail Playhouse",
+      "date": "2027-09-17",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Capt. Anderson's",
+      "date": "2027-09-30",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Horse Power Pavilion",
+      "date": "2027-10-01",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Capt. Anderson's",
+      "date": "2027-10-14",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Old Florida Fish House",
+      "date": "2027-10-28",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Old Florida Fish House",
+      "date": "2027-11-12",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-11-18",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Atelier",
+      "date": "2027-11-27",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Capt. Anderson's",
+      "date": "2027-12-02",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Panama City Center for the Arts",
+      "date": "2027-12-09",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    },
+    {
+      "performer": "Will Thompson",
+      "venue": "Old Florida Fish House",
+      "date": "2027-12-16",
+      "time_start": null,
+      "time_end": null,
+      "stage": null
+    }
+  ],
+  "changed": [],
+  "removed": []
+}
