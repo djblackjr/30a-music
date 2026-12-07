@@ -1,0 +1,23 @@
+{
+  "run_id": "20261207_152828_inbox",
+  "recorded_at": "2026-12-07T15:28:28",
+  "summary": {
+    "new": 1,
+    "changed": 0,
+    "removed": 0,
+    "unchanged": 3,
+    "total_delta": 1
+  },
+  "new": [
+    {
+      "performer": "Stevie Monce",
+      "venue": "Chiringo",
+      "date": "2026-12-10",
+      "time_start": "6:30 PM",
+      "time_end": null,
+      "stage": null
+    }
+  ],
+  "changed": [],
+  "removed": []
+}
