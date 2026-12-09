@@ -21,6 +21,34 @@ logger = logging.getLogger(__name__)
 
 MONDAY = 0
 
+# Findings a human has reviewed and rejected, so the weekly search can't
+# re-add them. Each entry is (date, venue substring, performer substring,
+# source URL), case-insensitive; a finding matching on date + venue +
+# performer, OR on the exact source URL, is dropped. Rejected 2026-12-08
+# against North Beach Social's own December lineup carousel:
+REJECTED_FINDINGS: tuple[tuple[str, str, str, str], ...] = (
+    # sowal "Ronni Kay open mic night" listing for a Wednesday; the venue's
+    # card has Matt McCarty's Jazz Jam that night (open mic is Mondays).
+    ("2026-12-16", "north beach social", "ronni kay",
+     "https://sowal.com/south-walton-events/ronni-kay-open-mic-night-at-north-beach-social-0-187-353-886-748-784-656-534"),
+    # stayhappening "Sydne's 60th" listing; the venue's card has Black Creek
+    # String Band on 12/26 and 12/27 as "Special Event, Details TBA".
+    ("2026-12-27", "north beach social", "black creek string band",
+     "https://stayhappening.com/e/sydnes-60th-at-north-beach-social-public-event-E2IT0083FJD"),
+)
+
+
+def _is_rejected(ev: dict) -> bool:
+    url = (ev.get("url") or "").strip()
+    venue = (ev.get("venue") or "").lower()
+    performer = (ev.get("performer") or "").lower()
+    for date, venue_sub, performer_sub, rejected_url in REJECTED_FINDINGS:
+        if url and url == rejected_url:
+            return True
+        if ev.get("date") == date and venue_sub in venue and performer_sub in performer:
+            return True
+    return False
+
 
 class FavoritesWatchCrawler:
     name = "favorites_watch"
@@ -65,4 +93,8 @@ class FavoritesWatchCrawler:
                 "source": "favorites_watch",
                 "observation_type": "ai_web_search",
             })
-        return events
+        kept = [e for e in events if not _is_rejected(e)]
+        if len(kept) != len(events):
+            logger.info("[FavoritesWatchCrawler] dropped %d previously rejected finding(s)",
+                        len(events) - len(kept))
+        return kept

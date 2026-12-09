@@ -236,3 +236,16 @@ def test_crawler_strips_venue_promo_title_down_to_the_performer_name(monkeypatch
     events = FavoritesWatchCrawler().fetch()
     assert len(events) == 1
     assert events[0]["performer"] == "Stranger Boy"
+
+
+def test_rejected_findings_are_dropped():
+    from app.crawlers.favorites_watch import _is_rejected
+    # Matches on date + venue + performer, even with a different URL/venue spelling.
+    assert _is_rejected({"date": "2026-12-16", "venue": "North Beach Social, Santa Rosa",
+                         "performer": "Ronni Kay Open Mic", "url": "https://example.com/x"})
+    # Matches on the exact rejected URL alone.
+    assert _is_rejected({"date": "2026-12-28", "venue": "?", "performer": "?",
+                         "url": "https://stayhappening.com/e/sydnes-60th-at-north-beach-social-public-event-E2IT0083FJD"})
+    # A different date for the same act/venue is kept.
+    assert not _is_rejected({"date": "2026-12-26", "venue": "North Beach Social",
+                             "performer": "Black Creek String Band", "url": None})
