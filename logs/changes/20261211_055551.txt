@@ -1,0 +1,13 @@
+Changelog: 20261211_055551
+Recorded: 2026-12-11T05:55:53
++8 new  ~0 changed  -0 removed  60 unchanged
+
+New (8):
+  · Chris Johnson @ Shunk Gulley  2026-11-12 4:00 PM
+  · Chris Johnson @ Shunk Gulley  2026-11-13 4:00 PM
+  · Trevor Finlay @ Shunk Gulley  2026-11-18 4:00 PM
+  · Trevor Finlay @ Shunk Gulley  2026-11-19 4:00 PM
+  · Trevor Finlay @ Shunk Gulley  2026-11-20 4:00 PM
+  · Dan Milicevic @ Shunk Gulley  2026-12-02 4:00 PM
+  · Dan Milicevic @ Shunk Gulley  2026-12-03 4:00 PM
+  · Dan Milicevic @ Shunk Gulley  2026-12-04 4:00 PM
