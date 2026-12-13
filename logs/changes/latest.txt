@@ -1,8 +1,8 @@
-Changelog: 20261212_055453
-Recorded: 2026-12-12T05:54:56
-+8 new  ~0 changed  -0 removed  60 unchanged
+Changelog: 20261213_043348
+Recorded: 2026-12-13T04:33:51
++9 new  ~0 changed  -0 removed  60 unchanged
 
-New (8):
+New (9):
   · Chris Johnson @ Shunk Gulley  2026-11-12 4:00 PM
   · Chris Johnson @ Shunk Gulley  2026-11-13 4:00 PM
   · Trevor Finlay @ Shunk Gulley  2026-11-18 4:00 PM
@@ -11,3 +11,4 @@ New (8):
   · Dan Milicevic @ Shunk Gulley  2026-12-02 4:00 PM
   · Dan Milicevic @ Shunk Gulley  2026-12-03 4:00 PM
   · Dan Milicevic @ Shunk Gulley  2026-12-04 4:00 PM
+  · Mike Whitty & Friends @ The Bay  2027-12-12 4:00 PM
