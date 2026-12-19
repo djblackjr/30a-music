@@ -1,0 +1,87 @@
+{
+  "run_id": "20261219_170928",
+  "recorded_at": "2026-12-19T17:09:31",
+  "summary": {
+    "new": 9,
+    "changed": 0,
+    "removed": 0,
+    "unchanged": 57,
+    "total_delta": 9
+  },
+  "new": [
+    {
+      "performer": "Trevor Finlay",
+      "venue": "Shunk Gulley",
+      "date": "2026-11-18",
+      "time_start": "4:00 PM",
+      "time_end": "8:00 PM",
+      "stage": null
+    },
+    {
+      "performer": "Trevor Finlay",
+      "venue": "Shunk Gulley",
+      "date": "2026-11-19",
+      "time_start": "4:00 PM",
+      "time_end": "8:00 PM",
+      "stage": null
+    },
+    {
+      "performer": "Trevor Finlay",
+      "venue": "Shunk Gulley",
+      "date": "2026-11-20",
+      "time_start": "4:00 PM",
+      "time_end": "8:00 PM",
+      "stage": null
+    },
+    {
+      "performer": "Dan Milicevic",
+      "venue": "Shunk Gulley",
+      "date": "2026-12-02",
+      "time_start": "4:00 PM",
+      "time_end": "8:00 PM",
+      "stage": null
+    },
+    {
+      "performer": "Dan Milicevic",
+      "venue": "Shunk Gulley",
+      "date": "2026-12-03",
+      "time_start": "4:00 PM",
+      "time_end": "8:00 PM",
+      "stage": null
+    },
+    {
+      "performer": "Dan Milicevic",
+      "venue": "Shunk Gulley",
+      "date": "2026-12-04",
+      "time_start": "4:00 PM",
+      "time_end": "8:00 PM",
+      "stage": null
+    },
+    {
+      "performer": "David Dunavent",
+      "venue": "Shunk Gulley",
+      "date": "2026-12-16",
+      "time_start": "4:00 PM",
+      "time_end": "8:00 PM",
+      "stage": null
+    },
+    {
+      "performer": "David Dunavent",
+      "venue": "Shunk Gulley",
+      "date": "2026-12-17",
+      "time_start": "4:00 PM",
+      "time_end": "8:00 PM",
+      "stage": null
+    },
+    {
+      "performer": "Mike Whitty & Friends",
+      "venue": "The Bay",
+      "date": "2027-12-19",
+      "time_start": "4:00 PM",
+      "time_end": "8:00 PM",
+      "stage": null
+    }
+  ],
+  "changed": [],
+  "removed": []
+}
