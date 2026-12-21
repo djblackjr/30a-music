@@ -246,6 +246,11 @@ _NON_MUSIC_PATTERNS: list[tuple[str, "re.Pattern"]] = [
     # = the whole raw title, no " @ "/" at " to split on, same as every
     # other no-act community listing above).
     ("fishing_event",  re.compile(r"\bfishing\s+(?:tournament|derby|day|rodeo)\b|\bkid\s+fishing\b", re.I)),
+    # A store's retail sale, not music -- confirmed live 2026-12-21
+    # ("Watercolor Store Holiday Sale" at WaterColor Store, 10 AM-6 PM daily,
+    # headlining the dashboard's "Today" list). Requires a sale-type word
+    # before "sale" so a bare act name containing "Sale" isn't caught.
+    ("retail_sale",    re.compile(r"\b(?:holiday|christmas|black\s+friday|cyber\s+monday|clearance|sidewalk|warehouse|garage|yard|end[- ]of[- ]season|semi[- ]annual|annual|summer|winter)\s+sale\b", re.I)),
 ]
 
 # Strong, unambiguous performer indicators in free text. "music from" added
