@@ -68,6 +68,8 @@ def test_detect_non_music():
     assert detect_non_music("Watercolor Store Holiday Sale") == "retail_sale"
     assert detect_non_music("Sidewalk Sale at Seaside") == "retail_sale"
     assert detect_non_music("Jake Sale Band") is None
+    assert detect_non_music("Fore Her Pink Run") == "sporting_event"
+    assert detect_non_music("Jingle Run 5K") == "sporting_event"
     assert detect_non_music("Camp Helen State Park: Guided History Tour") == "guided_tour"
     assert detect_non_music("Camp Helen State Park Ranger-Guided Nature Hike") == "guided_tour"
     assert detect_non_music("Cars of 30A at Alys Beach") == "car_show"

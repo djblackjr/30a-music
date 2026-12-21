@@ -173,7 +173,10 @@ _NON_MUSIC_PATTERNS: list[tuple[str, "re.Pattern"]] = [
     # "Turkey Day Run", "Memorial Day Run" -- a common naming convention this
     # crawler was missing (confirmed via a real "30A Thanksgiving Day Run"
     # listing that slipped through as a blank-venue event on the dashboard).
-    ("sporting_event", re.compile(r"\bironman\b|\btriathlon\b|\bmarathon\b|\b\d+k\s+run\b|\bfun run\b|\bday\s+run\b|trail\s+(?:race|run|trot)|\b\d+k\b|\bpoker\s+run\b", re.I)),
+    # "pink/color/charity/glow/jingle/santa run" and the "Fore Her" charity
+    # series added 2026-12-21 ("Fore Her Pink Run" at Baytowne, a charity
+    # race saved as if it were a performer).
+    ("sporting_event", re.compile(r"\bironman\b|\btriathlon\b|\bmarathon\b|\b\d+k\s+run\b|\bfun run\b|\bday\s+run\b|trail\s+(?:race|run|trot)|\b\d+k\b|\bpoker\s+run\b|\b(?:pink|color|charity|glow|jingle|santa)\s+run\b|\bfore\s+her\b", re.I)),
     # Widened to also match "Airshow" as one word (was "air show" only,
     # missing "Pensacola Beach Airshow: US Navy Blue Angels").
     ("air_show",       re.compile(r"\bair\s*show\b", re.I)),
