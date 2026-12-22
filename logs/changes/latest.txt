@@ -1,18 +1,22 @@
-Changelog: 20261221_210702
-Recorded: 2026-12-21T21:08:42
-+13 new  ~0 changed  -0 removed  64 unchanged
+Changelog: 20261222_192404
+Recorded: 2026-12-22T19:24:06
++17 new  ~0 changed  -0 removed  58 unchanged
 
-New (13):
-  · Christmas Night @ AJ's Grayton Beach  2026-12-25 4:00 PM
-  · Saturday Night - Dec.26th @ AJ's Grayton Beach  2026-12-26 8:00 PM
-  · Sunday Funday @ AJ's Grayton Beach  2026-12-27 12:00 PM
-  · Trevor Finlay @ Shunk Gulley  2026-11-20 4:00 PM
+New (17):
+  · Ring @ AJ's Grayton Beach  2026-12-31 5:00 PM
+  · New Year's Day Party @ AJ's Grayton Beach  2027-01-01 11:00 AM
+  · Friday Night Live Music - New Years Day @ AJ's Grayton Beach  2027-01-01 4:00 PM
+  · Saturday Live Music - January 2nd @ AJ's Grayton Beach  2027-01-02 8:00 PM
+  · Friday Night Live Music - January 8th @ AJ's Grayton Beach  2027-01-08 4:00 PM
+  · Saturday - Live Music - January 9th @ AJ's Grayton Beach  2027-01-09 8:00 PM
+  · Songwriters Festival @ AJ's Grayton Beach  2027-01-15 10:00 AM
+  · Songwriters Festival @ AJ's Grayton Beach  2027-01-16 10:00 AM
+  · Songwriters Festival @ AJ's Grayton Beach  2027-01-17 10:00 AM
+  · Friday Night Live Music - January 22nd @ AJ's Grayton Beach  2027-01-22 4:00 PM
+  · Saturday Live Music - January 23rd @ AJ's Grayton Beach  2027-01-23 8:00 PM
   · Dan Milicevic @ Shunk Gulley  2026-12-02 4:00 PM
   · Dan Milicevic @ Shunk Gulley  2026-12-03 4:00 PM
   · Dan Milicevic @ Shunk Gulley  2026-12-04 4:00 PM
   · David Dunavent @ Shunk Gulley  2026-12-16 4:00 PM
   · David Dunavent @ Shunk Gulley  2026-12-17 4:00 PM
   · David Dunavent @ Shunk Gulley  2026-12-18 4:00 PM
-  · Bryan 'Umphy' @ Crackings  2026-12-31 9:30 AM
-  · Blues Old Stand Trio @ Papa Surf  2026-12-24 6:00 PM
-  · Justin Fobes @ Shunk Gulley Oyster Bar  2026-12-23 4:00 PM
