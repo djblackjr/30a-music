@@ -1,16 +1,11 @@
-Changelog: 20261228_223443
-Recorded: 2026-12-28T22:36:09
-+11 new  ~0 changed  -0 removed  70 unchanged
+Changelog: 20261229_200250
+Recorded: 2026-12-29T20:02:54
++6 new  ~0 changed  -0 removed  67 unchanged
 
-New (11):
-  · Sunday Funday @ AJ's Grayton Beach  2027-01-03 12:00 PM
+New (6):
   · Dan Milicevic @ Shunk Gulley  2026-12-02 4:00 PM
   · Dan Milicevic @ Shunk Gulley  2026-12-03 4:00 PM
   · Dan Milicevic @ Shunk Gulley  2026-12-04 4:00 PM
   · David Dunavent @ Shunk Gulley  2026-12-16 4:00 PM
   · David Dunavent @ Shunk Gulley  2026-12-17 4:00 PM
   · David Dunavent @ Shunk Gulley  2026-12-18 4:00 PM
-  · Laura Lane @ Crackings.  2026-12-29 9:30 AM
-  · Blues Old Stand Trio @ Papa Surf  2026-12-31 6:00 PM
-  · Brett Stafford @ Red Fish Taco  2026-12-28 6:30 PM
-  · Michelle Malone & The Hot Toddies @ The Pavilion at Watersound Town Center  2027-05-08 2:00 PM
