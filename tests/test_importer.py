@@ -86,8 +86,10 @@ def test_normalise_drops_empty_artist():
     assert out == []
 
 
-def test_normalise_resolves_day_of_week_from_week_anchor():
-    # week_of 7/6 (a Monday in 2026) + Wednesday -> 2026-07-08
+def test_normalise_resolves_day_of_week_from_week_anchor(monkeypatch):
+    # week_of 7/6 (a Monday in 2026) + Wednesday -> 2026-07-08. The anchor's
+    # year comes from the local clock, so pin it to keep the test year-proof.
+    monkeypatch.setattr("app.images.importer.local_date", lambda: date(2026, 7, 1))
     out = _normalise([{"artist": "X", "day_of_week": "Wednesday", "week_of": "7/6", "time_start": "6PM"}], IMG)
     assert out[0]["date"] == "2026-07-08"
 
